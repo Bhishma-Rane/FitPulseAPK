@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A01E8D0B30AF157400AFC80E /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = A01E8D0A30AF157400AFC80E /* FirebaseCore */; };
+		A01E8D0D30AF159400AFC80E /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = A01E8D0C30AF159400AFC80E /* FirebaseAuth */; };
+		A01E8D0F30AF15FF00AFC80E /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = A01E8D0E30AF15FF00AFC80E /* FirebaseFirestore */; };
+		A01E8D1130AF160700AFC80E /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = A01E8D1030AF160700AFC80E /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A01E8C5730AF137C00AFC80E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +36,22 @@
 		A01E8C6030AF137C00AFC80E /* FitPulseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitPulseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A01E8D1330AF17D500AFC80E /* Exceptions for "FitPulse" folder in "FitPulse" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A01E8C4830AF137B00AFC80E /* FitPulse */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A01E8C4B30AF137B00AFC80E /* FitPulse */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A01E8D1330AF17D500AFC80E /* Exceptions for "FitPulse" folder in "FitPulse" target */,
+			);
 			path = FitPulse;
 			sourceTree = "<group>";
 		};
@@ -52,6 +72,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A01E8D0B30AF157400AFC80E /* FirebaseCore in Frameworks */,
+				A01E8D1130AF160700AFC80E /* FirebaseStorage in Frameworks */,
+				A01E8D0D30AF159400AFC80E /* FirebaseAuth in Frameworks */,
+				A01E8D0F30AF15FF00AFC80E /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +102,7 @@
 				A01E8C4B30AF137B00AFC80E /* FitPulse */,
 				A01E8C5930AF137C00AFC80E /* FitPulseTests */,
 				A01E8C6330AF137C00AFC80E /* FitPulseUITests */,
+				A01E8D0930AF157400AFC80E /* Frameworks */,
 				A01E8C4A30AF137B00AFC80E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +115,13 @@
 				A01E8C6030AF137C00AFC80E /* FitPulseUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A01E8D0930AF157400AFC80E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +144,10 @@
 			);
 			name = FitPulse;
 			packageProductDependencies = (
+				A01E8D0A30AF157400AFC80E /* FirebaseCore */,
+				A01E8D0C30AF159400AFC80E /* FirebaseAuth */,
+				A01E8D0E30AF15FF00AFC80E /* FirebaseFirestore */,
+				A01E8D1030AF160700AFC80E /* FirebaseStorage */,
 			);
 			productName = FitPulse;
 			productReference = A01E8C4930AF137B00AFC80E /* FitPulse.app */;
@@ -195,6 +231,9 @@
 			);
 			mainGroup = A01E8C4030AF137B00AFC80E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A01E8D0830AF154A00AFC80E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A01E8C4A30AF137B00AFC80E /* Products */;
 			projectDirPath = "";
@@ -395,11 +434,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FitPulse/FitPulse.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = G44KFU6W7N;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FitPulse/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSCameraUsageDescription = "For AI to analyse your picture of food";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "for health app integration";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "for health app integration";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -427,11 +472,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FitPulse/FitPulse.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = G44KFU6W7N;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FitPulse/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSCameraUsageDescription = "For AI to analyse your picture of food";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "for health app integration";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "for health app integration";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -578,6 +629,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A01E8D0830AF154A00AFC80E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A01E8D0A30AF157400AFC80E /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A01E8D0830AF154A00AFC80E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		A01E8D0C30AF159400AFC80E /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A01E8D0830AF154A00AFC80E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		A01E8D0E30AF15FF00AFC80E /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A01E8D0830AF154A00AFC80E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		A01E8D1030AF160700AFC80E /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A01E8D0830AF154A00AFC80E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A01E8C4130AF137B00AFC80E /* Project object */;
 }

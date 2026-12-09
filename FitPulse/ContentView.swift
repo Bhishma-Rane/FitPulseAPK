@@ -1,8 +1,8 @@
 //
 //  ContentView.swift
-//  FitPulse
+//  Workout Tracker
 //
-//  Created by Bhishma Rane on 11/19/26.
+//  Created by Bhishma Rane on 8/8/26.
 //
 
 import SwiftUI
